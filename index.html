@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />">
+    <link rel="shortcut icon" href="Images/favicon.ico" type="image/x-icon">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="">Logo</a>
+            </div>
+
+            <ul class="navbar">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="content.html">Content</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="slider">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="images/telegram-cloud-photo-size-5-6149832400221966300-y.jpg"
+                            alt="">
+                    </div>
+                    <div class="swiper-slide"><img src="images/telegram-cloud-photo-size-5-6149832400221966302-y.jpg"
+                            alt="">
+                    </div>
+
+                </div>
+
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-scrollbar"></div>
+                <div class="swiper-pagination"></div>
+
+            </div>
+        </section>
+
+        <section id=about_us>
+           <div class="about_container"> 
+             <div class="left"><img src="images/telegram-cloud-photo-size-5-6149832400221966299-y.jpg" alt=""></div>
+
+             <div class="right">
+                <small>About Us</small>
+                <h1>Lorem Ipsum</h1>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illum sunt eveniet voluptates rerum, optio esse error neque dignissimos, omnis architecto amet! Dolores dolor atque, at perferendis soluta delectus quae magni?</p>
+                
+                
+
+            </div>
+           </div>
+            </section> 
+            
+            <section id="service">
+                <div class="service_container">
+                    <h1>Why shop with us</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas reiciendis repudiandae qui? Iste deleniti explicabo officia reprehenderit aut dolores quo ex molestiae, consequuntur, est totam corporis rerum voluptate nihil ipsa!</p>
+                    <div class=service_cards>
+                        <div class="card">
+                        <i class="fa-regular fa-truck"></i>
+                          <h2>Fast Delivery</h2>
+                          <p>Free shipping to all townships</p>
+                       </div>
+                       <div class="card">
+                         <i class="fa-solid fa-shield"></i>
+                         <h2>Secure Payment</h2>
+                         <p>Your payment is secure with our enctyped system.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-headest"></i>
+                    <h2>24/7 support</h2>
+                    <p>Our dedicated team is here to jhelp you anytime.</p>
+                </div>
+            </div>                     
+        </div>     
+      </section>
+
+
+    </main>
+      
+
+    <footer>
+        <p>&copy; 2026 My Website. All right reserve.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            loop: true,
+            autoplay: { delay: 3000 },
+            speed: 3000,
+            effect: "coverflow",
+            // fade, slide, coverflow,cube
+
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+
+            scrollbar: {
+                el: ".swiper-scrollbar",
+            },
+
+            pagination: {
+                el: ".swiper-pagination",
+            }
+
+
+
+        });
+    </script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
